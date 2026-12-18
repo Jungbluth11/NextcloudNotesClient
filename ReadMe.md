@@ -10,15 +10,21 @@ A small asynchronous .NET client for the [Nextcloud Notes API](https://github.co
 
 The client builds the API base URL as `https://<server>/index.php/apps/notes/api/v1/`. The constructor requires HTTPS to protect credentials in transit.
 
-## Add the project
+## Installation
 
-Add a project reference to your solution:
+Install the package from NuGet:
 
 ```sh
-dotnet add reference ../NextcloudNotesClient/NextcloudNotesClient.csproj
+dotnet add package NextcloudNotesClient
 ```
 
-In C#:
+Or add this package reference to your project file:
+
+```xml
+<PackageReference Include="NextcloudNotesClient" Version="1.1.1" />
+```
+
+Then import the namespace in your C# code:
 
 ```csharp
 using Jungbluth11.NextcloudNotesClient;
